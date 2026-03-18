@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Landing page oficial de Augusto Acosta, escultor y artista visual especializado en arte público de gran formato."
+  />
+  <title>Augusto Acosta | Escultor</title>
+
+  <!-- Tipografía elegante y moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- =========================
+       NAVBAR
+  ========================== -->
+  <header class="header">
+    <div class="container header__container">
+      <a href="#hero" class="logo" aria-label="Ir al inicio">
+        <span class="logo__name">Augusto Acosta</span>
+        <span class="logo__tag">Escultor</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="mainNav">
+        <ul class="nav__list">
+          <li><a href="#bio">Biografía</a></li>
+          <li><a href="#destacadas">Obras</a></li>
+          <li><a href="#timeline">Trayectoria</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================
+         HERO
+    ========================== -->
+    <section class="hero" id="hero">
+      <div class="hero__media">
+        <img
+          src="img/hero.webp"
+          alt="Escultura destacada de Augusto Acosta"
+          class="hero__image"
+        />
+        <div class="hero__overlay"></div>
+      </div>
+
+      <div class="container hero__content">
+        <p class="eyebrow reveal">Arte público · Escultura monumental</p>
+        <h1 class="hero__title reveal">
+          Augusto Acosta
+        </h1>
+        <p class="hero__subtitle reveal">
+          Transformando el espacio en identidad, memoria y experiencia colectiva.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a href="#destacadas" class="btn btn--primary">Ver obras</a>
+          <a href="#contacto" class="btn btn--secondary">Contactar</a>
+        </div>
+
+        <ul class="hero__stats reveal">
+          <li>
+            <strong>45+</strong>
+            <span>Años de trayectoria</span>
+          </li>
+          <li>
+            <strong>15+</strong>
+            <span>Obras públicas</span>
+          </li>
+          <li>
+            <strong>LatAm</strong>
+            <span>Chile, Venezuela y Colombia</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =========================
+         BIOGRAFÍA
+    ========================== -->
+    <section class="about section" id="bio">
+      <div class="container about__grid">
+        <div class="about__image-wrap reveal">
+          <img
+            src="img/autor.webp"
+            alt="Retrato del escultor Augusto Acosta"
+            class="about__image"
+          />
+        </div>
+
+        <div class="about__content">
+          <p class="section__label reveal">Biografía</p>
+          <h2 class="section__title reveal">Una vida dedicada a esculpir memoria urbana</h2>
+
+          <p class="section__text reveal">
+            Artista visual y escultor especializado en la creación de hitos de arte urbano
+            de gran formato. Su trabajo se centra en transformar el espacio común en un activo
+            de identidad y cohesión social.
+          </p>
+
+          <p class="section__text reveal">
+            A través de formas orgánicas, sensibilidad escultórica y una profunda relación con
+            el territorio, sus obras dialogan con el paisaje, la ciudadanía y la memoria colectiva.
+          </p>
+
+          <div class="about__highlights reveal">
+            <article class="highlight-card">
+              <h3>Trayectoria</h3>
+              <p>Más de 45 años de actividad artística y una práctica consolidada en el arte público.</p>
+            </article>
+
+            <article class="highlight-card">
+              <h3>Escala</h3>
+              <p>Especialización en esculturas monumentales y proyectos urbanos de gran formato.</p>
+            </article>
+
+            <article class="highlight-card">
+              <h3>Territorio</h3>
+              <p>Obras y participación en distintas ciudades de Chile, Venezuela y Colombia.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         OBRAS DESTACADAS
+    ========================== -->
+    <section class="featured section" id="destacadas">
+      <div class="container">
+        <div class="section__heading reveal">
+          <p class="section__label">Obras destacadas</p>
+          <h2 class="section__title">Piezas que dialogan con la ciudad y el paisaje</h2>
+          <p class="section__intro">
+            Una selección de obras públicas recientes que representan la escala,
+            lenguaje y presencia territorial del artista.
+          </p>
+        </div>
+
+        <div class="featured__grid">
+          <article class="work-card reveal">
+            <div class="work-card__image-wrap">
+              <img src="img/placeholder.webp" alt="Obra Gota de Petróleo" class="work-card__image" />
+            </div>
+            <div class="work-card__content">
+              <span class="work-card__year">2024</span>
+              <h3>Gota de Petróleo</h3>
+              <p>Valencia, Estado Carabobo, Venezuela.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-card__image-wrap">
+              <img src="img/placeholder.webp" alt="Obra Sol de Cúcuta" class="work-card__image" />
+            </div>
+            <div class="work-card__content">
+              <span class="work-card__year">2023</span>
+              <h3>Sol de Cúcuta</h3>
+              <p>Norte de Santander, Colombia.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-card__image-wrap">
+              <img src="img/placeholder.webp" alt="Obra Ad Infinitum" class="work-card__image" />
+            </div>
+            <div class="work-card__content">
+              <span class="work-card__year">2019</span>
+              <h3>Ad Infinitum</h3>
+              <p>Homenaje a la ciudad de Concepción, Chile.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal">
+            <div class="work-card__image-wrap">
+              <img src="img/placeholder.webp" alt="Obra Caballito Oceánico" class="work-card__image" />
+            </div>
+            <div class="work-card__content">
+              <span class="work-card__year">2018</span>
+              <h3>Caballito Oceánico</h3>
+              <p>Playa Varadero, Isla de Margarita, Venezuela.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         LÍNEA DE TIEMPO
+    ========================== -->
+    <section class="timeline section" id="timeline">
+      <div class="container">
+        <div class="section__heading reveal">
+          <p class="section__label">Trayectoria</p>
+          <h2 class="section__title">Línea de tiempo</h2>
+          <p class="section__intro">
+            Un recorrido por hitos, obras y proyectos que han marcado la trayectoria
+            de Augusto Acosta desde sus inicios hasta la actualidad.
+          </p>
+        </div>
+
+        <div class="timeline__wrapper">
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2026</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Obra o hito de Augusto Acosta en 2026"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Gira Internacional de Arte</h3>
+                <p>Colombia - Chile.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2025</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Exposición retrospectiva de Augusto Acosta en 2025"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Exposición Retrospectiva ACoSTA 1975/2025</h3>
+                <p>Cinco décadas de actividad artística. Parque CostaZul, Isla de Margarita.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2024</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Gota de Petróleo, obra de Augusto Acosta en 2024"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Gota de Petróleo</h3>
+                <p>Obra pública emplazada en Valencia, Estado Carabobo, Venezuela.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2023</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Sol de Cúcuta, obra de Augusto Acosta en 2023"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Sol de Cúcuta</h3>
+                <p>Obra pública en Norte de Santander, Colombia.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2021</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Gente de la Tierra, obra de Augusto Acosta en 2021"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Gente de la Tierra</h3>
+                <p>Proyecto desarrollado en la Región del Biobío, Chile.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2019</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Ad Infinitum, obra de Augusto Acosta en 2019"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Ad Infinitum</h3>
+                <p>Escultura homenaje a la ciudad de Concepción, Chile.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2018</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Caballito Oceánico, obra de Augusto Acosta en 2018"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Caballito Oceánico</h3>
+                <p>Playa Varadero, Isla de Margarita, Venezuela.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2017</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Pez Astral, obra de Augusto Acosta en 2017"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Pez Astral</h3>
+                <p>Escultura pública en Playa El Agua, Isla de Margarita.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2016</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Serie de obras públicas de Augusto Acosta en 2016"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Danza de Pescadoras · Madre Pescadora · Hombres del Mar</h3>
+                <p>Serie de obras públicas en Porlamar, Estado Nueva Esparta, Venezuela.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2015</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Gran Pez y Olas del Mar, obras de Augusto Acosta en 2015"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Gran Pez · Olas del Mar</h3>
+                <p>Obras públicas desarrolladas en Isla de Margarita, Venezuela.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2014</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Mariposa Oceánica, obra de Augusto Acosta en 2014"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Mariposa Oceánica</h3>
+                <p>Escultura pública en Parque CostaZul, Pampatar.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2013</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Madre Pescadora, obra de Augusto Acosta en 2013"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Madre Pescadora</h3>
+                <p>Homenaje a la mujer margariteña en Boca de Río, Isla de Margarita.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2011</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Hombres del Mar, obra de Augusto Acosta en 2011"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Hombres del Mar</h3>
+                <p>Homenaje a la ciudad de Porlamar.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">2000</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Nacimiento - Natividad 2.000, obra de Augusto Acosta en 2000"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Nacimiento - Natividad 2.000</h3>
+                <p>Escultura pública en Los Robles, Isla de Margarita.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">1994 / 1996</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="El Pez Nuestro de Cada Día, obra de Augusto Acosta entre 1994 y 1996"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>El Pez Nuestro de Cada Día</h3>
+                <p>Primera Bienal de Arte Urbano, Talcahuano, Chile.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__year">1978</div>
+            <div class="timeline__content">
+              <div class="timeline__image-wrap">
+                <img
+                  src="img/placeholder.webp"
+                  alt="Cachama, uno de los hitos iniciales de Augusto Acosta en 1978"
+                  class="timeline__image"
+                />
+              </div>
+              <div class="timeline__text">
+                <h3>Cachama</h3>
+                <p>Uno de los hitos iniciales registrados en su trayectoria artística.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         FRASE / CITA
+    ========================== -->
+    <section class="quote-block section">
+      <div class="container">
+        <blockquote class="quote reveal">
+          <p>“Hacer del Arte un Hecho Cotidiano”</p>
+          <footer>Augusto Acosta</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- =========================
+         CONTACTO
+    ========================== -->
+    <section class="contact section" id="contacto">
+      <div class="container contact__grid">
+        <div class="contact__content reveal">
+          <p class="section__label">Contacto</p>
+          <h2 class="section__title">Conversemos sobre arte, ciudad y proyectos</h2>
+          <p class="section__text">
+            Para colaboraciones, encargos, exposiciones o proyectos de arte público,
+            puedes contactar directamente al escultor.
+          </p>
+        </div>
+
+        <div class="contact__card reveal">
+          <a href="mailto:acostaradaescultor@gmail.com" class="contact__item">
+            <span class="contact__label">Email</span>
+            <span class="contact__value">acostaradaescultor@gmail.com</span>
+          </a>
+
+          <a href="tel:+56972531422" class="contact__item">
+            <span class="contact__label">Teléfono</span>
+            <span class="contact__value">+56 9 7253 1422</span>
+          </a>
+
+          <a
+            href="https://instagram.com/augustoacostaescultor"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact__item"
+          >
+            <span class="contact__label">Instagram</span>
+            <span class="contact__value">@augustoacostaescultor</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer class="footer">
+    <div class="container footer__container">
+      <div>
+        <p class="footer__brand">Augusto Acosta</p>
+        <p class="footer__text">Escultor · Arte público · Memoria territorial</p>
+      </div>
+
+      <p class="footer__copy">
+        © 2026 Augusto Acosta. Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
